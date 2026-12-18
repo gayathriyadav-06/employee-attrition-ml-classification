@@ -37,7 +37,7 @@ Python (Pandas, Matplotlib, Seaborn, Scikit-learn), Power BI.
 - `employee_attrition_.ipynb`: full analysis and model
 - `Employee_attrition.csv`: dataset
 - `Employee_Attrition_Dashboard.pbix`: Power BI dashboard (Overview, Demographics, Performance, Executive Action Plan)
-- `Project_Report.pdf`, `Project_Presentation.pptx`: written report and slides
+- `Employee_Attrition_Report.pdf`, `Employee_Attrition_Presentation.pptx`: written report and slides
 
 ## Limitations
 - Sample dataset, one snapshot, no dates.
