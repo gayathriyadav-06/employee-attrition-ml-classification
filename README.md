@@ -7,7 +7,7 @@ Exploratory analysis, a logistic regression baseline and a Power BI dashboard th
 - **Result:** 237 employees (16.1%) left.
 - **Question set:** Who is leaving? Why? Which department has the biggest problem?
 
-## Key findings (recalculated from the CSV)
+## Key findings
 | Pattern | Evidence |
 |---|---|
 | Overtime | 30.5% left with overtime vs 10.4% without (about 2.9x) |
